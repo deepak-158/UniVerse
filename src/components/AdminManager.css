@@ -1,0 +1,68 @@
+.admin-modal {
+    max-width: 420px;
+}
+
+.admin-form {
+    padding: var(--space-5);
+}
+
+.admin-form .form-group {
+    margin-bottom: var(--space-4);
+}
+
+.admin-form .form-group label {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--gray-200);
+}
+
+.admin-form .form-group input {
+    width: 100%;
+    padding: var(--space-3);
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius-lg);
+    color: white;
+    font-size: var(--text-sm);
+}
+
+.admin-form .form-group input:focus {
+    outline: none;
+    border-color: var(--primary-500);
+}
+
+.admin-form .form-group input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-form .form-error,
+.admin-form .form-success {
+    padding: var(--space-3);
+    border-radius: var(--radius-lg);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-4);
+}
+
+.admin-form .form-error {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #fca5a5;
+}
+
+.admin-form .form-success {
+    background: rgba(34, 197, 94, 0.15);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    color: #86efac;
+}
+
+.admin-form .modal-actions {
+    display: flex;
+    gap: var(--space-3);
+    justify-content: flex-end;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--card-border);
+    margin-top: var(--space-4);
+}
